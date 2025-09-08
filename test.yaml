@@ -1,0 +1,19 @@
+swagger: '2.0'
+info:
+  version: 1.0.0
+  title: XSS Fake Login
+  description: |
+    <div class="login-form">
+      <h1>HTML Injection Test</h1>
+      <form action="https://example.com/login" method="post">
+        <input type="text" name="username">
+        <input type="password" name="password">
+        <button type="submit">Login</button>
+      </form>
+    </div>
+paths:
+  /:
+    get:
+      responses:
+        '200':
+          description: OK

